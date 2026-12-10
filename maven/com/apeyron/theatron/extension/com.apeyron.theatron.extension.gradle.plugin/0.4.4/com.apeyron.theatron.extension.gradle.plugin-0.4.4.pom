@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.apeyron.theatron.extension</groupId>
+  <artifactId>com.apeyron.theatron.extension.gradle.plugin</artifactId>
+  <version>0.4.4</version>
+  <packaging>pom</packaging>
+  <name>Theatron extension</name>
+  <description>Compiles a Theatron extension descriptor and packages the thin jar, release envelope and catalog entry.</description>
+  <url>https://github.com/theatronmc/extension-sdk</url>
+  <licenses>
+    <license>
+      <name>Apache License, Version 2.0</name>
+      <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+      <distribution>repo</distribution>
+    </license>
+  </licenses>
+  <scm>
+    <connection>scm:git:https://github.com/theatronmc/extension-sdk.git</connection>
+    <url>https://github.com/theatronmc/extension-sdk</url>
+  </scm>
+  <dependencies>
+    <dependency>
+      <groupId>com.apeyron.theatron</groupId>
+      <artifactId>extension-gradle-plugin</artifactId>
+      <version>0.4.4</version>
+    </dependency>
+  </dependencies>
+</project>

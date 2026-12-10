@@ -1,0 +1,100 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.apeyron.theatron",
+    "module": "extension-gradle-plugin",
+    "version": "0.4.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.5.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "extension-gradle-plugin-0.4.4.jar",
+          "url": "extension-gradle-plugin-0.4.4.jar",
+          "size": 32892,
+          "sha512": "a8659999430f9481d6e1e43d267b475184d7cc73361da5111ab5a25e8ad0b5f15bfb7dd6e89eabeeca986f84d9a4e581f538dca21126d8ef90a18a7827db371c",
+          "sha256": "e2b331feee75da2eed00c5a316be7bec171ac1c6aec094d0c323eca25a331472",
+          "sha1": "1e0b859c73b51cc5c3209078ffcae626288c5d7a",
+          "md5": "757dfd07c5fc5dd008d3f389d8a6955d"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "extension-gradle-plugin-0.4.4.jar",
+          "url": "extension-gradle-plugin-0.4.4.jar",
+          "size": 32892,
+          "sha512": "a8659999430f9481d6e1e43d267b475184d7cc73361da5111ab5a25e8ad0b5f15bfb7dd6e89eabeeca986f84d9a4e581f538dca21126d8ef90a18a7827db371c",
+          "sha256": "e2b331feee75da2eed00c5a316be7bec171ac1c6aec094d0c323eca25a331472",
+          "sha1": "1e0b859c73b51cc5c3209078ffcae626288c5d7a",
+          "md5": "757dfd07c5fc5dd008d3f389d8a6955d"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "extension-gradle-plugin-0.4.4-sources.jar",
+          "url": "extension-gradle-plugin-0.4.4-sources.jar",
+          "size": 18048,
+          "sha512": "6983996a0ef612a374cfc7d74bf533f23fd250bcb72db7aae03ca32e8fb9dac2b154bc26e160c9a4c135f54dda243fda5d82b66d21524b2af23ba4e2ff702cd4",
+          "sha256": "4275556dd9477ea57f9d29db4db656cfa5293ef88ad6962901f090aedddc1a06",
+          "sha1": "ece0e282aed0e3973d4fdc44dd0da30125b3ccd3",
+          "md5": "0531d27a4e1133faa8f338dfe1816706"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "extension-gradle-plugin-0.4.4-javadoc.jar",
+          "url": "extension-gradle-plugin-0.4.4-javadoc.jar",
+          "size": 128586,
+          "sha512": "c68342afc434a217f402bff5c2a583668a8a002bf1aae28111c046e47898a8c49fd0b2cc1a24a98f029118d8c0cf01d6c0b926466b124eb6edf7af5d322c3f78",
+          "sha256": "bc8c8f908926b79e47e64415f6354d7ef4809fada0a7f13093780dba29746aed",
+          "sha1": "fa5ca7138c6afdba461181faddebf50fe2f7d712",
+          "md5": "9c4edb8c999d972fe92052977b465e97"
+        }
+      ]
+    }
+  ]
+}

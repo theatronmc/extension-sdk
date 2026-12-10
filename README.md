@@ -1,7 +1,22 @@
 # Theatron Extension SDK
 
-The SDK and Gradle plugin let developers build Kotlin extensions for Theatron on Paper. Authors compile an extension into a JAR and install it in `plugins/Theatron/extensions/local/` on their server.
+SDK and Gradle plugin sources for Kotlin extensions that run on Theatron for Paper.
+The [extension starter](https://github.com/theatronmc/extension-template) shows how
+to build a JAR and install it in `plugins/Theatron/extensions/local/`.
 
-The first public SDK release is in preparation. This repository will host the SDK sources, API documentation, and release notes under Apache-2.0. The Kotlin starter and examples will be available under MIT in the [extension template repository](https://github.com/theatronmc/extension-template).
+## Build and check the SDK
 
-See the [Theatron website](https://www.theatronmc.com/) for product information.
+Use JDK 21.
+
+```sh
+cd apps/plugin
+./gradlew check
+```
+
+The Gradle group is `com.apeyron.theatron`. The plugin ID is
+`com.apeyron.theatron.extension`. Use the starter to resolve the
+SDK version supported by your Theatron installation.
+
+Copyright 2026 Apeyron S.r.l.
+
+Licensed under [Apache-2.0](LICENSE).
